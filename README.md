@@ -62,12 +62,6 @@ NumPy – Numerical operations
 
 Matplotlib – Visualization
 
-⚙️ Installation
-# Clone the repository
-git clone https://github.com/Shashwath-EP/Vehicle-Number-Plate-Detection-System-by-Edge-Systems.git
-
-# Navigate to project directory
-cd Vehicle-Number-Plate-Detection-System-by-Edge-Systems
 
 # Install dependencies
 pip install -r requirements.txt
